@@ -1,0 +1,11 @@
+# downloaded and derived data are rebuilt by `make`; only small result tables and figures are committed
+raw/
+data/
+data_s2/
+out/
+out_s2/
+out_rob/
+.venv/
+__pycache__/
+*.pyc
+.env

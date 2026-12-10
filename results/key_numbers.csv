@@ -1,0 +1,416 @@
+key,value,description,source
+mape_pre_SN_Kamakura,12.956805768476928,MAPE % SN pre Kamakura (skip variant),forecast_summary.csv
+mape_pre_Combo_Kamakura,12.344760780486098,MAPE % Combo pre Kamakura (skip variant),forecast_summary.csv
+mape_post_SN_Kamakura,15.657556875011206,MAPE % SN post Kamakura (skip variant),forecast_summary.csv
+mape_post_Combo_Kamakura,12.873895585097335,MAPE % Combo post Kamakura (skip variant),forecast_summary.csv
+mape_pre_SN_Fujisawa,19.048163654225547,MAPE % SN pre Fujisawa (skip variant),forecast_summary.csv
+mape_pre_Combo_Fujisawa,17.112889105933725,MAPE % Combo pre Fujisawa (skip variant),forecast_summary.csv
+mape_post_SN_Fujisawa,7.626441903438618,MAPE % SN post Fujisawa (skip variant),forecast_summary.csv
+mape_post_Combo_Fujisawa,7.662958812737539,MAPE % Combo post Fujisawa (skip variant),forecast_summary.csv
+mape_pre_SN_Odawara,24.53731044484466,MAPE % SN pre Odawara (skip variant),forecast_summary.csv
+mape_pre_Combo_Odawara,23.333004611307224,MAPE % Combo pre Odawara (skip variant),forecast_summary.csv
+mape_post_SN_Odawara,5.92470161514271,MAPE % SN post Odawara (skip variant),forecast_summary.csv
+mape_post_Combo_Odawara,5.620341348652932,MAPE % Combo post Odawara (skip variant),forecast_summary.csv
+mape_pre_SN_Hakone,15.91342782689158,MAPE % SN pre Hakone (skip variant),forecast_summary.csv
+mape_pre_Combo_Hakone,16.16831409477033,MAPE % Combo pre Hakone (skip variant),forecast_summary.csv
+mape_post_SN_Hakone,5.0094086752289035,MAPE % SN post Hakone (skip variant),forecast_summary.csv
+mape_post_Combo_Hakone,4.392874527536464,MAPE % Combo post Hakone (skip variant),forecast_summary.csv
+mape_pre_SN_Chigasaki,32.439068081903166,MAPE % SN pre Chigasaki (skip variant),forecast_summary.csv
+mape_pre_Combo_Chigasaki,27.85114732002432,MAPE % Combo pre Chigasaki (skip variant),forecast_summary.csv
+mape_post_SN_Chigasaki,42.1447245882233,MAPE % SN post Chigasaki (skip variant),forecast_summary.csv
+mape_post_Combo_Chigasaki,37.053083350244584,MAPE % Combo post Chigasaki (skip variant),forecast_summary.csv
+combo_better_pre,30.0,series where Combo beats SN (pre),forecast_summary.csv
+combo_series_pre,36.0,series scored (pre),forecast_summary.csv
+combo_median_rel_pre,0.9318416749193915,median relative MAE Combo/SN (pre),forecast_summary.csv
+combo_better_post,25.0,series where Combo beats SN (post),forecast_summary.csv
+combo_series_post,36.0,series scored (post),forecast_summary.csv
+combo_median_rel_post,0.9516779094597645,median relative MAE Combo/SN (post),forecast_summary.csv
+boot_post_Chigasaki_diff_pts,-5.091641237978714,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_post_Chigasaki_ci_lo,-12.576695647932187,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_post_Chigasaki_ci_hi,1.0273199665123518,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_post_Chigasaki_share_boot_below_0,0.9325,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_pre_Chigasaki_diff_pts,-4.587920761878841,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_pre_Chigasaki_ci_lo,-7.109278023128865,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_pre_Chigasaki_ci_hi,-2.262364470064405,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_pre_Chigasaki_share_boot_below_0,1.0,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_post_Fujisawa_diff_pts,0.03651690929892088,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_post_Fujisawa_ci_lo,-0.7763200009837516,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_post_Fujisawa_ci_hi,0.736709956985876,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_post_Fujisawa_share_boot_below_0,0.471,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_pre_Fujisawa_diff_pts,-1.935274548291827,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_pre_Fujisawa_ci_lo,-3.7183415232210266,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_pre_Fujisawa_ci_hi,-0.14826913237448544,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_pre_Fujisawa_share_boot_below_0,0.984,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_post_Fujisawa_long_diff_pts,-0.11288543272664454,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_post_Fujisawa_long_ci_lo,-0.7798781339369392,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_post_Fujisawa_long_ci_hi,0.45582510401849724,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_post_Fujisawa_long_share_boot_below_0,0.634,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_pre_Fujisawa_long_diff_pts,-1.9454926723997508,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_pre_Fujisawa_long_ci_lo,-3.5714495522378167,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_pre_Fujisawa_long_ci_hi,-0.3615975488462009,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_pre_Fujisawa_long_share_boot_below_0,0.9935,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_post_Fukui_nights_diff_pts,-1.7397236818284632,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_post_Fukui_nights_ci_lo,-3.049435343324106,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_post_Fukui_nights_ci_hi,-0.6343353400886802,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_post_Fukui_nights_share_boot_below_0,1.0,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_pre_Fukui_nights_diff_pts,-1.0777888078452043,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_pre_Fukui_nights_ci_lo,-1.716308425912109,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_pre_Fukui_nights_ci_hi,-0.45943522061423486,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_pre_Fukui_nights_share_boot_below_0,1.0,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_post_Hakone_diff_pts,-0.6165341476924397,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_post_Hakone_ci_lo,-1.401256231946047,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_post_Hakone_ci_hi,0.17532142432594316,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_post_Hakone_share_boot_below_0,0.9395,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_pre_Hakone_diff_pts,0.25488626787875107,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_pre_Hakone_ci_lo,-0.8062754873821588,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_pre_Hakone_ci_hi,1.50990113482258,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_pre_Hakone_share_boot_below_0,0.351,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_post_Kamakura_diff_pts,-2.783661289913873,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_post_Kamakura_ci_lo,-4.621964246350725,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_post_Kamakura_ci_hi,-0.6250432051969139,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_post_Kamakura_share_boot_below_0,0.9955,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_pre_Kamakura_diff_pts,-0.612044987990831,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_pre_Kamakura_ci_lo,-1.6977418031415057,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_pre_Kamakura_ci_hi,0.4123789970107712,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_pre_Kamakura_share_boot_below_0,0.8785,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_post_Kanagawa_nights_diff_pts,-0.7115804199159661,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_post_Kanagawa_nights_ci_lo,-2.0430330019026046,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_post_Kanagawa_nights_ci_hi,0.29980747774209565,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_post_Kanagawa_nights_share_boot_below_0,0.8805,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_pre_Kanagawa_nights_diff_pts,-0.80818102760537,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_pre_Kanagawa_nights_ci_lo,-1.5059865021876546,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_pre_Kanagawa_nights_ci_hi,-0.15274878236963957,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_pre_Kanagawa_nights_share_boot_below_0,0.9925,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_post_Odawara_diff_pts,-0.30436026648977815,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_post_Odawara_ci_lo,-2.290075630707602,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_post_Odawara_ci_hi,1.7190733368558646,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_post_Odawara_share_boot_below_0,0.606,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+boot_pre_Odawara_diff_pts,-1.2043058335374333,"Combo - SN MAPE points, block bootstrap (diff_pts)",r4_mape_boot.csv
+boot_pre_Odawara_ci_lo,-3.425022389570673,"Combo - SN MAPE points, block bootstrap (ci_lo)",r4_mape_boot.csv
+boot_pre_Odawara_ci_hi,0.7997267432434616,"Combo - SN MAPE points, block bootstrap (ci_hi)",r4_mape_boot.csv
+boot_pre_Odawara_share_boot_below_0,0.875,"Combo - SN MAPE points, block bootstrap (share_boot_below_0)",r4_mape_boot.csv
+rain_off_pct_Kamakura,-2.0192321597014007,"% monthly visitors per extra rainy off day, Kamakura",sensitivity.csv
+rain_off_lo_Kamakura,-3.390892256197442,95% CI low,sensitivity.csv
+rain_off_hi_Kamakura,-0.6280971765796672,95% CI high,sensitivity.csv
+rain_off_p_Kamakura,0.00456873994086196,p (HAC),sensitivity.csv
+rain_off_pct_Fujisawa,-2.671067538663763,"% monthly visitors per extra rainy off day, Fujisawa",sensitivity.csv
+rain_off_lo_Fujisawa,-4.308290817153171,95% CI low,sensitivity.csv
+rain_off_hi_Fujisawa,-1.0058324283603315,95% CI high,sensitivity.csv
+rain_off_p_Fujisawa,0.0017602008508970923,p (HAC),sensitivity.csv
+rain_off_pct_Odawara,-2.408500502237232,"% monthly visitors per extra rainy off day, Odawara",sensitivity.csv
+rain_off_lo_Odawara,-3.867156053616938,95% CI low,sensitivity.csv
+rain_off_hi_Odawara,-0.9277122859926656,95% CI high,sensitivity.csv
+rain_off_p_Odawara,0.00150837466390228,p (HAC),sensitivity.csv
+rain_off_pct_Hakone,-0.009304253877806534,"% monthly visitors per extra rainy off day, Hakone",sensitivity.csv
+rain_off_lo_Hakone,-0.729720288063862,95% CI low,sensitivity.csv
+rain_off_hi_Hakone,0.716339923754794,95% CI high,sensitivity.csv
+rain_off_p_Hakone,0.9798785699821815,p (HAC),sensitivity.csv
+rain_off_pct_Chigasaki,-1.6427960560223998,"% monthly visitors per extra rainy off day, Chigasaki",sensitivity.csv
+rain_off_lo_Chigasaki,-4.226383726401995,95% CI low,sensitivity.csv
+rain_off_hi_Chigasaki,1.0104864375271472,95% CI high,sensitivity.csv
+rain_off_p_Chigasaki,0.22258469737697406,p (HAC),sensitivity.csv
+beach_rain_pct,-4.505551252590545,% beach visitors per rainy off day,beach.csv
+beach_rain_lo,-8.468097603842006,95% CI low,beach.csv
+beach_rain_hi,-0.37146062907150723,95% CI high,beach.csv
+ci_level_pct,95.0,confidence level used for all intervals,convention
+beach_rain_p,0.032997671929177796,p,beach.csv
+beach_sun10_pct,3.776477417384605,% beach visitors per +10 h sun,beach.csv
+alt_main_Kamakura_pct,-2.0192321597014007,rain off-day % with station tsujido,r1_s1_alt_station.csv
+alt_main_Kamakura_p,0.00456873994086196,p,r1_s1_alt_station.csv
+alt_alt_Kamakura_pct,-2.487887684994017,rain off-day % with station yokohama,r1_s1_alt_station.csv
+alt_alt_Kamakura_p,0.00021312963187714972,p,r1_s1_alt_station.csv
+alt_main_Fujisawa_pct,-2.671067538663763,rain off-day % with station tsujido,r1_s1_alt_station.csv
+alt_main_Fujisawa_p,0.0017602008508970923,p,r1_s1_alt_station.csv
+alt_alt_Fujisawa_pct,-2.127745683280502,rain off-day % with station yokohama,r1_s1_alt_station.csv
+alt_alt_Fujisawa_p,0.0315509650276712,p,r1_s1_alt_station.csv
+alt_main_Chigasaki_pct,-1.6427960560223998,rain off-day % with station tsujido,r1_s1_alt_station.csv
+alt_main_Chigasaki_p,0.22258469737697406,p,r1_s1_alt_station.csv
+alt_alt_Chigasaki_pct,-1.564730341771392,rain off-day % with station yokohama,r1_s1_alt_station.csv
+alt_alt_Chigasaki_p,0.1936919090704199,p,r1_s1_alt_station.csv
+alt_main_Odawara_pct,-2.408500502237232,rain off-day % with station odawara,r1_s1_alt_station.csv
+alt_main_Odawara_p,0.00150837466390228,p,r1_s1_alt_station.csv
+alt_alt_Odawara_pct,-2.028304014023097,rain off-day % with station tsujido,r1_s1_alt_station.csv
+alt_alt_Odawara_p,0.038913677249240546,p,r1_s1_alt_station.csv
+alt_main_Hakone_pct,-0.009304253877806534,rain off-day % with station hakone,r1_s1_alt_station.csv
+alt_main_Hakone_p,0.9798785699821815,p,r1_s1_alt_station.csv
+alt_alt_Hakone_pct,-0.5558373696371466,rain off-day % with station odawara,r1_s1_alt_station.csv
+alt_alt_Hakone_p,0.4213096422209074,p,r1_s1_alt_station.csv
+perm_p_Kamakura,0.004995004995004995,"permutation p, weather shuffled within calendar month",r2_s1_placebo.csv
+placebo_sd_pct_Kamakura,0.7444252368545549,placebo SD (log points x100),r2_s1_placebo.csv
+perm_p_Fujisawa,0.014985014985014986,"permutation p, weather shuffled within calendar month",r2_s1_placebo.csv
+placebo_sd_pct_Fujisawa,1.0398956683129301,placebo SD (log points x100),r2_s1_placebo.csv
+perm_p_Chigasaki,0.2987012987012987,"permutation p, weather shuffled within calendar month",r2_s1_placebo.csv
+placebo_sd_pct_Chigasaki,1.6095712999433025,placebo SD (log points x100),r2_s1_placebo.csv
+perm_p_Odawara,0.03696303696303696,"permutation p, weather shuffled within calendar month",r2_s1_placebo.csv
+placebo_sd_pct_Odawara,1.146974075164942,placebo SD (log points x100),r2_s1_placebo.csv
+perm_p_Hakone,0.981018981018981,"permutation p, weather shuffled within calendar month",r2_s1_placebo.csv
+placebo_sd_pct_Hakone,0.4387280785240039,placebo SD (log points x100),r2_s1_placebo.csv
+loyo_min_Kamakura,-2.427670923859049,LOYO min %,r3_s1_loyo.csv
+loyo_max_Kamakura,-1.4230734311672433,LOYO max %,r3_s1_loyo.csv
+loyo_p05_Kamakura,15.0,LOYO fits with p < 0.05,r3_s1_loyo.csv
+loyo_n_Kamakura,15.0,LOYO fits,r3_s1_loyo.csv
+loyo_min_Fujisawa,-3.124982823381739,LOYO min %,r3_s1_loyo.csv
+loyo_max_Fujisawa,-2.1030724098524356,LOYO max %,r3_s1_loyo.csv
+loyo_p05_Fujisawa,15.0,LOYO fits with p < 0.05,r3_s1_loyo.csv
+loyo_n_Fujisawa,15.0,LOYO fits,r3_s1_loyo.csv
+loyo_min_Odawara,-2.7328107171758598,LOYO min %,r3_s1_loyo.csv
+loyo_max_Odawara,-1.9623662138475217,LOYO max %,r3_s1_loyo.csv
+loyo_p05_Odawara,15.0,LOYO fits with p < 0.05,r3_s1_loyo.csv
+loyo_n_Odawara,15.0,LOYO fits,r3_s1_loyo.csv
+loyo_min_Hakone,-0.23951226941408832,LOYO min %,r3_s1_loyo.csv
+loyo_max_Hakone,0.277880191901847,LOYO max %,r3_s1_loyo.csv
+loyo_p05_Hakone,0.0,LOYO fits with p < 0.05,r3_s1_loyo.csv
+loyo_n_Hakone,13.0,LOYO fits,r3_s1_loyo.csv
+loyo_min_Chigasaki,-2.198956151059228,LOYO min %,r3_s1_loyo.csv
+loyo_max_Chigasaki,-1.0760654441809958,LOYO max %,r3_s1_loyo.csv
+loyo_p05_Chigasaki,0.0,LOYO fits with p < 0.05,r3_s1_loyo.csv
+loyo_n_Chigasaki,15.0,LOYO fits,r3_s1_loyo.csv
+covidlong_pct_Odawara,-2.5100456416441874,rain off-day % with COVID window to 2023-04,r8_s1_covid_long.csv
+covidlong_pct_Hakone,-0.12972537865915124,rain off-day % with COVID window to 2023-04,r8_s1_covid_long.csv
+covidlong_pct_Chigasaki,-1.4449695143647134,rain off-day % with COVID window to 2023-04,r8_s1_covid_long.csv
+covidlong_pct_Fujisawa,-2.5728905272230818,rain off-day % with COVID window to 2023-04,r8_s1_covid_long.csv
+covidlong_pct_Kamakura,-1.9923032845402089,rain off-day % with COVID window to 2023-04,r8_s1_covid_long.csv
+crowd_rho,-0.43346774193548393,"Spearman rho, visitors per resident vs SN MAPE 2015-19",crowding.csv
+crowd_rho_p,0.014849217156947972,p,crowding.csv
+size_coef,-0.15057316784539543,log SN MAPE per log annual visitors (with crowding),crowding.csv
+size_p,0.009117405609702613,p size,crowding.csv
+crowd_given_size_p,0.3417056456023291,p crowding given size,crowding.csv
+crowd_n,31.0,municipalities,crowding.csv
+e1_eno_offday_pct,1.7748490255146576,"% daily vehicles, offday",e1_day_response.csv
+e1_eno_offday_lo,1.3583894715448075,95% CI low,e1_day_response.csv
+e1_eno_offday_hi,2.1930197211176283,95% CI high,e1_day_response.csv
+e1_eno_rain_light_pct,-2.305076449931842,"% daily vehicles, rain_light",e1_day_response.csv
+e1_eno_rain_light_lo,-2.851164915543325,95% CI low,e1_day_response.csv
+e1_eno_rain_light_hi,-1.7559183375045806,95% CI high,e1_day_response.csv
+e1_eno_rain_heavy_pct,-7.124310120091437,"% daily vehicles, rain_heavy",e1_day_response.csv
+e1_eno_rain_heavy_lo,-8.048130225126183,95% CI low,e1_day_response.csv
+e1_eno_rain_heavy_hi,-6.1912085987183785,95% CI high,e1_day_response.csv
+e1_eno_rain_next_pct,0.17419788154406923,"% daily vehicles, rain_next",e1_day_response.csv
+e1_eno_rain_next_lo,-0.28129862609594936,95% CI low,e1_day_response.csv
+e1_eno_rain_next_hi,0.631775012634006,95% CI high,e1_day_response.csv
+e1_kam_offday_pct,-1.9383144279103481,"% daily vehicles, offday",e1_day_response.csv
+e1_kam_offday_lo,-2.3461705244115505,95% CI low,e1_day_response.csv
+e1_kam_offday_hi,-1.5287549000501666,95% CI high,e1_day_response.csv
+e1_kam_rain_light_pct,-1.3605317619712287,"% daily vehicles, rain_light",e1_day_response.csv
+e1_kam_rain_light_lo,-1.9112903967757555,95% CI low,e1_day_response.csv
+e1_kam_rain_light_hi,-0.806680670603277,95% CI high,e1_day_response.csv
+e1_kam_rain_heavy_pct,-5.885170683000618,"% daily vehicles, rain_heavy",e1_day_response.csv
+e1_kam_rain_heavy_lo,-6.792384371640003,95% CI low,e1_day_response.csv
+e1_kam_rain_heavy_hi,-4.969126850265104,95% CI high,e1_day_response.csv
+e1_kam_rain_next_pct,0.1218024612498203,"% daily vehicles, rain_next",e1_day_response.csv
+e1_kam_rain_next_lo,-0.37232196295776676,95% CI low,e1_day_response.csv
+e1_kam_rain_next_hi,0.6183775994699214,95% CI high,e1_day_response.csv
+e1_kokomae_offday_pct,-0.00413685383624518,"% daily vehicles, offday",e1_day_response.csv
+e1_kokomae_offday_lo,-0.5196856943602501,95% CI low,e1_day_response.csv
+e1_kokomae_offday_hi,0.5140837776729468,95% CI high,e1_day_response.csv
+e1_kokomae_rain_light_pct,-1.6649273943319387,"% daily vehicles, rain_light",e1_day_response.csv
+e1_kokomae_rain_light_lo,-2.3643992707596317,95% CI low,e1_day_response.csv
+e1_kokomae_rain_light_hi,-0.9604444266397838,95% CI high,e1_day_response.csv
+e1_kokomae_rain_heavy_pct,-6.080855672763208,"% daily vehicles, rain_heavy",e1_day_response.csv
+e1_kokomae_rain_heavy_lo,-7.090960293974414,95% CI low,e1_day_response.csv
+e1_kokomae_rain_heavy_hi,-5.05976922083865,95% CI high,e1_day_response.csv
+e1_kokomae_rain_next_pct,0.30714610431643585,"% daily vehicles, rain_next",e1_day_response.csv
+e1_kokomae_rain_next_lo,-0.2745004814846741,95% CI low,e1_day_response.csv
+e1_kokomae_rain_next_hi,0.8921851298887784,95% CI high,e1_day_response.csv
+s2alt_tsujido_Enoshima_rain_light,-2.2821252155380223,% with alternative station,r1_s2_alt_station.csv
+s2alt_tsujido_Enoshima_rain_heavy,-7.0594093708542305,% with alternative station,r1_s2_alt_station.csv
+s2alt_tsujido_Kamakura_rain_light,-1.3991749276630383,% with alternative station,r1_s2_alt_station.csv
+s2alt_tsujido_Kamakura_rain_heavy,-5.824284402856916,% with alternative station,r1_s2_alt_station.csv
+s2alt_tsujido_Kokomae_rain_light,-1.6914746655738555,% with alternative station,r1_s2_alt_station.csv
+s2alt_tsujido_Kokomae_rain_heavy,-6.035120797730986,% with alternative station,r1_s2_alt_station.csv
+s2alt_yokohama_Enoshima_rain_light,-2.2968285734791927,% with alternative station,r1_s2_alt_station.csv
+s2alt_yokohama_Enoshima_rain_heavy,-6.979893143384686,% with alternative station,r1_s2_alt_station.csv
+s2alt_yokohama_Kamakura_rain_light,-1.4120875522289134,% with alternative station,r1_s2_alt_station.csv
+s2alt_yokohama_Kamakura_rain_heavy,-5.293201037299166,% with alternative station,r1_s2_alt_station.csv
+s2alt_yokohama_Kokomae_rain_light,-1.4868758092061896,% with alternative station,r1_s2_alt_station.csv
+s2alt_yokohama_Kokomae_rain_heavy,-5.678453287631113,% with alternative station,r1_s2_alt_station.csv
+s2alt_odawara_Enoshima_rain_light,-2.160738640068305,% with alternative station,r1_s2_alt_station.csv
+s2alt_odawara_Enoshima_rain_heavy,-6.535497735789974,% with alternative station,r1_s2_alt_station.csv
+s2alt_odawara_Kamakura_rain_light,-1.6001276098048023,% with alternative station,r1_s2_alt_station.csv
+s2alt_odawara_Kamakura_rain_heavy,-5.142482892370992,% with alternative station,r1_s2_alt_station.csv
+s2alt_odawara_Kokomae_rain_light,-1.832608707990968,% with alternative station,r1_s2_alt_station.csv
+s2alt_odawara_Kokomae_rain_heavy,-5.807459024010209,% with alternative station,r1_s2_alt_station.csv
+s2perm_Enoshima_rain_light,0.000999000999000999,permutation p,r2_s2_placebo.csv
+s2placebo_sd_Enoshima_rain_light,0.40458493737963286,placebo SD x100,r2_s2_placebo.csv
+s2perm_Enoshima_rain_heavy,0.000999000999000999,permutation p,r2_s2_placebo.csv
+s2placebo_sd_Enoshima_rain_heavy,0.49457558101485816,placebo SD x100,r2_s2_placebo.csv
+s2perm_Kamakura_rain_light,0.001998001998001998,permutation p,r2_s2_placebo.csv
+s2placebo_sd_Kamakura_rain_light,0.40805319812943636,placebo SD x100,r2_s2_placebo.csv
+s2perm_Kamakura_rain_heavy,0.000999000999000999,permutation p,r2_s2_placebo.csv
+s2placebo_sd_Kamakura_rain_heavy,0.4868909116640929,placebo SD x100,r2_s2_placebo.csv
+s2perm_Kokomae_rain_light,0.001998001998001998,permutation p,r2_s2_placebo.csv
+s2placebo_sd_Kokomae_rain_light,0.47693148593485457,placebo SD x100,r2_s2_placebo.csv
+s2perm_Kokomae_rain_heavy,0.000999000999000999,permutation p,r2_s2_placebo.csv
+s2placebo_sd_Kokomae_rain_heavy,0.5929198151211486,placebo SD x100,r2_s2_placebo.csv
+s2loyo_Enoshima_rain_heavy_min,-7.639173171557934,LOYO min %,r3_s2_loyo.csv
+s2loyo_Enoshima_rain_heavy_max,-6.737981472967847,LOYO max %,r3_s2_loyo.csv
+s2loyo_Enoshima_rain_light_min,-2.473375394363486,LOYO min %,r3_s2_loyo.csv
+s2loyo_Enoshima_rain_light_max,-2.1017007536355825,LOYO max %,r3_s2_loyo.csv
+s2loyo_Kamakura_rain_heavy_min,-6.252399530217256,LOYO min %,r3_s2_loyo.csv
+s2loyo_Kamakura_rain_heavy_max,-5.639163482830023,LOYO max %,r3_s2_loyo.csv
+s2loyo_Kamakura_rain_light_min,-1.680848329744189,LOYO min %,r3_s2_loyo.csv
+s2loyo_Kamakura_rain_light_max,-1.2639164263379965,LOYO max %,r3_s2_loyo.csv
+s2loyo_Kokomae_rain_heavy_min,-6.516890321220714,LOYO min %,r3_s2_loyo.csv
+s2loyo_Kokomae_rain_heavy_max,-5.851753124809845,LOYO max %,r3_s2_loyo.csv
+s2loyo_Kokomae_rain_light_min,-2.1784045987982004,LOYO min %,r3_s2_loyo.csv
+s2loyo_Kokomae_rain_light_max,-1.5172974759805835,LOYO max %,r3_s2_loyo.csv
+hourly_tests,34.0,hourly coefficients tested,r5_multiplicity.csv
+hourly_holm_sig,21.0,significant after Holm,r5_multiplicity.csv
+hourly_bh_sig,25.0,significant after BH,r5_multiplicity.csv
+hourly_raw_sig,25.0,significant unadjusted,r5_multiplicity.csv
+hour_Enoshima_6_pct,-16.516503308024255,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_7_pct,-13.830825558859217,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_8_pct,-8.84911714842237,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_9_pct,-4.8129842953607564,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_10_pct,-1.39439011866479,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_11_pct,-0.13703570804535214,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_12_pct,0.47400460682218704,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_13_pct,0.5896816546524741,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_14_pct,0.3539960951969512,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_15_pct,0.4774250551421888,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_16_pct,-1.6114475867821887,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_17_pct,-3.5270206513703606,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_18_pct,-10.259163182121489,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_19_pct,-14.94302303695828,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_20_pct,-13.83065695579181,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_21_pct,-14.95155421622476,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Enoshima_22_pct,-15.794738357837012,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_6_pct,-14.585888155479687,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_7_pct,-11.534821499730652,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_8_pct,-7.543720513991392,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_9_pct,-3.659459399504761,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_10_pct,-2.3783244537893267,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_11_pct,-1.1473479030985168,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_12_pct,-0.3624821878915885,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_13_pct,-0.5466791826524986,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_14_pct,-0.44690563863594157,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_15_pct,0.15636132185974372,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_16_pct,-1.4838114423707638,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_17_pct,-2.942891106630363,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_18_pct,-6.621124947391943,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_19_pct,-10.829192223984563,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_20_pct,-12.027224426875382,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_21_pct,-12.604935707457532,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hour_Kamakura_22_pct,-13.844312598970465,% vehicles on rainy off days at this hour,r5_multiplicity.csv
+hr6_Enoshima_rain_light_5,-13.043922329114466,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_5,-26.475047545481488,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_6,-10.198658302140373,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_6,-24.28644154913887,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_7,-7.863099086556435,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_7,-21.221549576504163,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_8,-5.053394910547304,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_8,-13.695547704525756,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_9,-3.232205976662017,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_9,-6.8895016559901485,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_10,-0.32338673504206383,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_10,-2.8106145937346283,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_11,0.6258591359300736,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_11,-1.149609543536001,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_12,0.7330643909285506,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_12,0.12812980765417592,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_13,0.5876130345447983,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_13,0.5924518984045335,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_14,0.5746103571315553,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_14,0.05931990657097597,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_15,0.9688077924759453,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_15,-0.17686305116291212,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_16,-0.06532355667067113,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_16,-3.644528677049619,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_17,-1.5178900094642178,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_17,-6.153484788765306,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_18,-6.386707975259698,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_18,-15.195220835229861,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_19,-9.620945665683568,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_19,-21.5824938935417,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_20,-7.937079796322588,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_20,-21.13640204310362,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_21,-8.671627128481752,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_21,-22.690262641285365,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_22,-9.578452843441854,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_22,-23.455158053455282,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_light_23,-11.124202919488834,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Enoshima_rain_heavy_23,-24.81049476552518,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_5,-10.695815820592102,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_5,-22.056068730688537,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_6,-9.623125403087895,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_6,-21.178116671906977,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_7,-7.079506585582996,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_7,-17.505647440574478,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_8,-4.019218808923619,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_8,-12.33444240794357,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_9,-1.7755819969611175,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_9,-6.276610599735733,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_10,-1.1170479633122232,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_10,-4.14442854049798,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_11,-0.01835697517791335,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_11,-2.7310547115526607,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_12,0.4702992884363377,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_12,-1.5349730564991226,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_13,0.542884676706934,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_13,-2.0759306939274302,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_14,0.22636171005299133,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_14,-1.3966314982888695,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_15,0.9108644589210568,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_15,-0.9069725635179604,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_16,-0.43264558297533284,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_16,-2.959674110343502,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_17,-1.3938324571043936,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_17,-5.104111886500496,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_18,-3.9548781902073227,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_18,-10.28602699882455,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_19,-7.140371948335611,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_19,-15.824388378302368,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_20,-7.922271376479539,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_20,-17.551997280228882,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_21,-7.510317458578575,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_21,-19.370833935281617,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_22,-8.380956172320154,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_22,-21.057814496381333,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_light_23,-9.164306814622847,"% vs dry, off days, by hour",r6_hour_rain.csv
+hr6_Kamakura_rain_heavy_23,-22.66750364982021,"% vs dry, off days, by hour",r6_hour_rain.csv
+ratio_tbin_<15,1.4748045083989858,% Kamakura/Enoshima ratio vs 20-25 C days,r7_ratio_temperature.csv
+ratio_tbin_15-20,0.7939507828813142,% Kamakura/Enoshima ratio vs 20-25 C days,r7_ratio_temperature.csv
+ratio_tbin_20-25,0.0,% Kamakura/Enoshima ratio vs 20-25 C days,r7_ratio_temperature.csv
+ratio_tbin_25-30,0.11278222210893141,% Kamakura/Enoshima ratio vs 20-25 C days,r7_ratio_temperature.csv
+ratio_tbin_>=30,-0.466820564685011,% Kamakura/Enoshima ratio vs 20-25 C days,r7_ratio_temperature.csv
+e6_Fujisawa_seasonal_corr_within_year,0.5378096777741657,seasonal_corr_within_year,e6_seasonal_annual.csv
+e6_Fujisawa_visitors_vs_2019_2022,0.9038629532415142,visitors_vs_2019_2022,e6_seasonal_annual.csv
+e6_Fujisawa_traffic_vs_2019_2022,0.971823804931783,traffic_vs_2019_2022,e6_seasonal_annual.csv
+e6_Fujisawa_visitors_vs_2019_2023,1.04005352059148,visitors_vs_2019_2023,e6_seasonal_annual.csv
+e6_Fujisawa_traffic_vs_2019_2023,0.9641737723129264,traffic_vs_2019_2023,e6_seasonal_annual.csv
+e6_Fujisawa_visitors_vs_2019_2024,1.0783235643231412,visitors_vs_2019_2024,e6_seasonal_annual.csv
+e6_Fujisawa_traffic_vs_2019_2024,0.9534241472124129,traffic_vs_2019_2024,e6_seasonal_annual.csv
+e6_Fujisawa_visitors_vs_2019_2025,1.1220049683524018,visitors_vs_2019_2025,e6_seasonal_annual.csv
+e6_Fujisawa_traffic_vs_2019_2025,0.8913551686062633,traffic_vs_2019_2025,e6_seasonal_annual.csv
+e6_Kamakura_seasonal_corr_within_year,0.05696187537862987,seasonal_corr_within_year,e6_seasonal_annual.csv
+e6_Kamakura_visitors_vs_2019_2022,0.6398008618118403,visitors_vs_2019_2022,e6_seasonal_annual.csv
+e6_Kamakura_traffic_vs_2019_2022,0.9892398642512288,traffic_vs_2019_2022,e6_seasonal_annual.csv
+e6_Kamakura_visitors_vs_2019_2023,0.6738581021832833,visitors_vs_2019_2023,e6_seasonal_annual.csv
+e6_Kamakura_traffic_vs_2019_2023,0.966423207364721,traffic_vs_2019_2023,e6_seasonal_annual.csv
+e6_Kamakura_visitors_vs_2019_2024,0.8719975408989937,visitors_vs_2019_2024,e6_seasonal_annual.csv
+e6_Kamakura_traffic_vs_2019_2024,0.9427808541114658,traffic_vs_2019_2024,e6_seasonal_annual.csv
+e6_Kamakura_visitors_vs_2019_2025,0.8829205750256599,visitors_vs_2019_2025,e6_seasonal_annual.csv
+e6_Kamakura_traffic_vs_2019_2025,0.9526805519433965,traffic_vs_2019_2025,e6_seasonal_annual.csv
+hatsumode_min_pct,-52.20849424138232,"Hachimangu 1-3 Jan vs January weekdays, min %",e6_holiday_windows.csv
+hatsumode_max_pct,-44.59821619284416,"Hachimangu 1-3 Jan vs January weekdays, max %",e6_holiday_windows.csv
+comove_resid,0.9150655369322838,residual correlation Kamakura-Enoshima,e2_comovement.csv
+e4_Fujisawa_2024_mape_sn,6.97271017846613,monthly evaluation mape_sn,r9_e4_boot.csv
+e4_Fujisawa_2024_mape_traffic,11.725688968102673,monthly evaluation mape_traffic,r9_e4_boot.csv
+e4_Fujisawa_2024_diff_pts,4.752978789636542,monthly evaluation diff_pts,r9_e4_boot.csv
+e4_Fujisawa_2024_ci_lo,0.38668046466796324,monthly evaluation ci_lo,r9_e4_boot.csv
+e4_Fujisawa_2024_ci_hi,10.01437818426281,monthly evaluation ci_hi,r9_e4_boot.csv
+e4_Fujisawa_2025_mape_sn,8.280173628411104,monthly evaluation mape_sn,r9_e4_boot.csv
+e4_Fujisawa_2025_mape_traffic,19.490210309419776,monthly evaluation mape_traffic,r9_e4_boot.csv
+e4_Fujisawa_2025_diff_pts,11.210036681008674,monthly evaluation diff_pts,r9_e4_boot.csv
+e4_Fujisawa_2025_ci_lo,5.54874133704592,monthly evaluation ci_lo,r9_e4_boot.csv
+e4_Fujisawa_2025_ci_hi,17.13629552868389,monthly evaluation ci_hi,r9_e4_boot.csv
+e4_Kamakura_2024_mape_sn,22.277473951247178,monthly evaluation mape_sn,r9_e4_boot.csv
+e4_Kamakura_2024_mape_traffic,19.209339131601876,monthly evaluation mape_traffic,r9_e4_boot.csv
+e4_Kamakura_2024_diff_pts,-3.068134819645301,monthly evaluation diff_pts,r9_e4_boot.csv
+e4_Kamakura_2024_ci_lo,-4.594136799508873,monthly evaluation ci_lo,r9_e4_boot.csv
+e4_Kamakura_2024_ci_hi,-1.5852194436162788,monthly evaluation ci_hi,r9_e4_boot.csv
+e4_Kamakura_2025_mape_sn,9.037639798775235,monthly evaluation mape_sn,r9_e4_boot.csv
+e4_Kamakura_2025_mape_traffic,24.67899239714436,monthly evaluation mape_traffic,r9_e4_boot.csv
+e4_Kamakura_2025_diff_pts,15.641352598369126,monthly evaluation diff_pts,r9_e4_boot.csv
+e4_Kamakura_2025_ci_lo,6.850185362742247,monthly evaluation ci_lo,r9_e4_boot.csv
+e4_Kamakura_2025_ci_hi,24.906558803007233,monthly evaluation ci_hi,r9_e4_boot.csv
