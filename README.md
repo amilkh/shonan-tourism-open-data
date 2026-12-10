@@ -89,6 +89,18 @@ Full write-up with every robustness check: [`results/RESULTS.md`](results/RESULT
 - COVID and shock windows were set with hindsight, publication lags are ignored, and there are only two post-COVID
   test years.
 
+## Google Trends check
+
+`inputs/google_trends/` holds Google Trends interest-over-time CSVs downloaded by hand from the Trends website on
+10 December 2026 (Japan, monthly 2004 onwards, for 江ノ島, 鎌倉, 箱根, 小田原 and 茅ヶ崎; 江ノ島 weekly for the past
+five years; "Kamakura" worldwide). They are committed because the website download cannot be scripted (Trends
+robots.txt disallows automated access). Data source: Google Trends (https://www.google.com/trends).
+
+`python src/trends_cities.py` compares each series with official monthly visitors (within-year seasonal
+correlation, year-on-year correlation excluding 2020-22, and a one-month nowcast with no look-ahead). Output:
+`results/tables/trends_cities.csv`. Only the specific place name 江ノ島 tracks the visitor season (r = 0.78);
+broad city names such as 鎌倉 and 箱根 do not, and no series improved the nowcast.
+
 ## Licence
 
 All rights reserved; no licence is granted for the code at this stage. Data remain under their publishers' terms above.
