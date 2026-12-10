@@ -105,8 +105,8 @@ def fig3_rain_visitors() -> None:
     for k, v in enumerate(est):
         ax.text(k, min(lo[k], 0) - 0.3, f"{v:.1f}%".replace("-0.0%", "0.0%"), ha="center", va="top", fontsize=10, color=INK)
     ax.axhline(0, color=GREY, lw=1)
-    ax.set_xticks(np.arange(len(labels)), labels)
-    ax.set_ylabel("Monthly visitors per extra\nrainy weekend or holiday day (%)")
+    ax.set_xticks(np.arange(len(labels)), labels, rotation=30, ha="right")
+    ax.set_ylabel("Monthly visitors per extra\nrainy day off (%)")
     ax.set_ylim(min(lo) - 1.5, max(hi) + 0.8)
     fig.savefig(F / "fig3_rain_effect_visitors.png")
     plt.close(fig)
@@ -216,7 +216,7 @@ def fig3_rain_by_hour() -> None:
         ax.axvspan(11, 15, color=RULE, alpha=0.45, lw=0)
         ax.set_title(g, color=INK, loc="left")
         ax.set_xticks(range(6, 24, 3))
-        ax.set_xlabel("Hour of day (weekends and holidays)")
+        ax.set_xlabel("Hour of day (days off)")
         ax.grid(axis="x", visible=False)
     axes[0].set_ylabel("Vehicles vs dry day (%)")
     for ax in axes:
@@ -248,7 +248,7 @@ def fig4_monthly_index() -> None:
         ax.axvspan(pd.Timestamp("2020-01-01"), pd.Timestamp("2021-12-31"), color=RULE, alpha=0.5, lw=0)
         r = a[(a.city == city) & (a.kind == "seasonal_corr_within_year")].value.iloc[0]
         ax.set_title(f"{city}: seasonal agreement r = {r:.2f}", color=INK, loc="left")
-        ax.set_ylabel("2019 average = 100")
+        ax.set_ylabel("2019 = 100")
     for ax in axes:
         ax.text(pd.Timestamp("2021-01-01"), ax.get_ylim()[1] * 0.97, "no road data 2020-21", ha="center",
                 va="top", fontsize=9.5, color=GREY)
