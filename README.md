@@ -91,4 +91,4 @@ Full write-up with every robustness check: [`results/RESULTS.md`](results/RESULT
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Data remain under their publishers' terms above.
+All rights reserved; no licence is granted for the code at this stage. Data remain under their publishers' terms above.
